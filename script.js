@@ -2341,7 +2341,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ctx.font      = '10px Nunito, sans-serif';
         ctx.fillStyle = '#7aaace';
         ctx.fillText('i-mobyl: Inclusive Mobility Interventions for Young Adolescents and Livable Urban Spaces', TEXT_X, 52);
-        ctx.fillText('Developed by Amna Azeem · www.i-mobyl.eu', TEXT_X, 65);
+        ctx.fillText('www.i-mobyl.eu', TEXT_X, 65);
 
         // ── LEGEND (top-left of map area) ───
         const LX = 18, LY = HEADER + 16;
