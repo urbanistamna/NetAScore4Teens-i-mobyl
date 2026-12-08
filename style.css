@@ -2902,3 +2902,19 @@ body.dark-mode .city-card strong, body.dark-mode .city-card a { color:#c4b5fd; }
 /* Source link in the curious-fact card */
 .map-fact-link { margin-left:auto; font-size:10px; font-weight:700; color:#fff; text-decoration:none; white-space:nowrap; }
 .map-fact-link:hover { text-decoration:underline; }
+
+/* Funders on the landing page */
+.intro-funders {
+    position:absolute; bottom:18px; left:50%; transform:translateX(-50%); z-index:3;
+    display:flex; align-items:center; gap:14px; padding:8px 18px; border-radius:14px;
+    background:rgba(255,252,248,0.42); border:1px solid rgba(255,255,255,0.55);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    box-shadow:0 4px 18px rgba(15,23,42,0.08); white-space:nowrap;
+}
+.intro-funders span { font-size:11px; font-weight:700; color:#4b5563; }
+.intro-funders a { display:flex; }
+.intro-funders img { height:24px; width:auto; display:block; }
+@media (max-width:560px) {
+    .intro-funders { gap:10px; padding:7px 12px; }
+    .intro-funders img { height:19px; }
+}
