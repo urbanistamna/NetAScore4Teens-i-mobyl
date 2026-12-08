@@ -1917,30 +1917,6 @@ document.addEventListener('DOMContentLoaded', () => {
             showEmpty();
         };
 
-        // Snap slider + chip to match the score tier of a clicked road
-        function snapSliderToScore(score) {
-            // <= boundaries, matching scoreColor()/scoreLabel() exactly — using
-            // strict < here previously meant a score of exactly e.g. 0.60 could
-            // get labeled "Moderate" by scoreLabel but snap to the "Good" chip.
-            const chipIndex = score <= 0.2 ? 0 : score <= 0.4 ? 1 : score <= 0.6 ? 2 : score <= 0.8 ? 3 : 4;
-            const range = CHIP_RANGES[chipIndex];
-            threshold      = range.min;
-            thresholdMax   = range.max;
-            thresholdLabel = range.label;
-            // Activate the matching chip
-            document.querySelectorAll('.face-chip').forEach((c, i) => {
-                c.classList.toggle('fc-active', i === chipIndex);
-            });
-            document.getElementById('clear-filter').style.display = 'block';
-            applyThreshold();
-            // Move slider thumb to the road's actual score (not the tier's
-            // minimum). Must run AFTER applyThreshold(), since applyThreshold()
-            // itself repositions the thumb to `threshold` (the tier's min) —
-            // setting this before it would just get overwritten.
-            const mk = document.getElementById('legend-marker');
-            if (mk) mk.style.left = (score * 100).toFixed(1) + '%';
-        }
-
         // Straight-line distance from a screen point to a segment, in
         // screen pixels — used to find which candidate road a tap was
         // actually closest to.
@@ -2045,9 +2021,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 // desktop-only mousemove/hover handler below, which is what
                 // previously left touch devices with a tap that "did nothing".
                 showDetail(props);
-                // Snap slider to the score tier of the clicked road
-                const scoreVal = props[currentMode === 'walkability' ? 'index_walk_ft' : 'index_bike_ft'];
-                if (scoreVal !== null && scoreVal !== undefined) snapSliderToScore(scoreVal);
                 // Pop the sheet open to 40% of the screen for every newly
                 // selected road, per request — the rail stays clear since
                 // the sheet only spans from its left edge rightward.
