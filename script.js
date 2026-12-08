@@ -23,7 +23,7 @@ let pinMarker        = null;
 const CITIES = {
     salzburg: {
         label: 'Salzburg', country: 'Austria', role: 'Living Lab',
-        tiles:  'https://urbanistamna.github.io/Dashboard-NetAScore4Teens/netascore.pmtiles',
+        tiles:  'netascore_salzburg.pmtiles',
         center: [13.055, 47.809], zoom: 12, bbox: '47.77,12.98,47.84,13.13',
         link:   'https://www.i-mobyl.eu/living-lab-salzburg/'
     },
