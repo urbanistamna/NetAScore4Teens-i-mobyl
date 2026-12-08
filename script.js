@@ -110,8 +110,8 @@ const PARTNERS = [
     { group: 'partner', name: 'UWM.Mobilität',                      logo: 'uwm.png',            url: 'https://www.uwm.at/' },
     { group: 'partner', name: 'Tranquil City',                      logo: 'tranquil-city.png',  url: 'https://www.tranquilcity.co.uk/home' },
 
-    { group: 'funder',  name: 'Driving Urban Transitions Partnership', logo: 'dut.png',         url: 'https://dutpartnership.eu/projects/i-mobyl' },
-    { group: 'funder',  name: 'Co-funded by the European Union',    logo: 'eu-cofunded.png',    url: 'https://european-union.europa.eu/' },
+    { group: 'funder',  name: 'Driving Urban Transitions Partnership', logo: 'dut-clear.png',         url: 'https://dutpartnership.eu/projects/i-mobyl' },
+    { group: 'funder',  name: 'Co-funded by the European Union',    logo: 'eu-cofunded-clear.png',    url: 'https://european-union.europa.eu/' },
 
     { group: 'other',   name: 'Guildford Borough Council',          url: 'https://guildford.gov.uk/article/26246/Meet-our-community-wellbeing-team' },
     { group: 'other',   name: 'Kings College Guildford',            url: 'https://www.kingscollegeguildford.com/' },
